@@ -30,7 +30,7 @@ st.markdown("""
 
 # Header
 st.title("🎓 Student Performance Prediction System")
-st.subtitle("ML Project | Python, SQL, Scikit-learn, Pandas")
+st.write("### ML Project | Python, SQL, Scikit-learn, Pandas")
 
 # Initialize model
 try:
